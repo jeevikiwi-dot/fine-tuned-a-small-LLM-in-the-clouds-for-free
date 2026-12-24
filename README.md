@@ -1,7 +1,7 @@
 # fine-tuned-a-small-LLM-in-the-clouds-for-free
 # 🌾 Indian Agriculture AI Assistant (Fine-Tuned Llama 3.2 1B)
 
-[![Open In Colab](https://google.com)](https://google.com)
+
 
 ## 📌 Project Overview
 This project fine-tunes Meta's **Llama 3.2 1B** language model on **22,615 Indian Agriculture Q&A pairs** (`KisanVaani/agriculture-qa-english-only`) using **Unsloth** and **QLoRA** (4-bit quantization) on a free Google Colab T4 GPU.
